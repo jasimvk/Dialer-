@@ -1,0 +1,6 @@
+{
+  "name": "iOS Dialer AI",
+  "description": "An iPhone-inspired dialer with voice feedback and an integrated Gemini AI voice assistant.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
